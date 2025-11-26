@@ -1,0 +1,5 @@
+{
+  "name": "GenAI Slides",
+  "description": "A dynamic presentation generator powered by Gemini 2.5 Flash. Generates visual, slide-based history of AI.",
+  "requestFramePermissions": []
+}
